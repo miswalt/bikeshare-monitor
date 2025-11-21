@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# PyDeck temp files
+*.json
+
+# Local data
+assets/*.DS_Store

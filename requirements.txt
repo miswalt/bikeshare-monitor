@@ -1,0 +1,5 @@
+streamlit>=1.32
+pandas>=2.1
+requests>=2.31
+pydeck>=0.8
+streamlit-autorefresh>=1.0
